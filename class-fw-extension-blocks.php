@@ -1355,7 +1355,7 @@ class FW_Extension_Blocks extends FW_Extension {
 		return $this->pick_shortcode_options( 'flexbox', array(
 			'direction', 'gap', 'justify_content', 'align_items',
 			'wrap', 'reverse', 'align_content', 'width',
-			'flex_grow', 'align_self', 'order', 'background',
+			'flex_grow', 'align_self', 'order', 'background', 'bg_effect',
 			'border_preset', 'min_height',
 		) );
 	}
